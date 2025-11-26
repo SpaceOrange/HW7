@@ -1,6 +1,6 @@
 # HW7
 패키지 만들기
-HW7/n
+HW7\n
   main.py/n
   CalCulator/n
     __init__.py/n
